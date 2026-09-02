@@ -1,5 +1,5 @@
 {
-  "checksum": "dc4d48ee0a2f31644dd98b1000ebfe88",
+  "checksum": "4c0af16f38b55fc1c458bd1682f3d9e6",
   "root": "@grain/libbinaryen@link-dev:./package.json",
   "node": {
     "ocaml@5.3.0@d41d8cd9": {
