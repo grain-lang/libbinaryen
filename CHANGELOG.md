@@ -1,5 +1,21 @@
 # Changelog
 
+## [134.0.0](https://github.com/grain-lang/libbinaryen/compare/v133.0.0...v134.0.0) (2026-12-08)
+
+
+### ⚠ BREAKING CHANGES
+
+* Update to binaryen v134
+* drop support for ocaml 4
+
+### Features
+
+* **ci:** Timeout long running actions ([821e4d4](https://github.com/grain-lang/libbinaryen/commit/821e4d422768271c7e05aa5c656bdad05d495e1d))
+* drop support for ocaml 4 ([8e632fb](https://github.com/grain-lang/libbinaryen/commit/8e632fbdebd3fd62ad2a0c24a4bbcdd8db050959))
+* Ensure libuv patch paths match setup-ocaml ([#189](https://github.com/grain-lang/libbinaryen/issues/189)) ([895d003](https://github.com/grain-lang/libbinaryen/commit/895d0035a66eed7997a419e92f231c08621b930e))
+* Update to binaryen v134 ([e58f14f](https://github.com/grain-lang/libbinaryen/commit/e58f14f881f254cd44a90d1f888c749de4aa5497))
+* Upgrade ci dependencies ([#160](https://github.com/grain-lang/libbinaryen/issues/160)) ([57c0cd0](https://github.com/grain-lang/libbinaryen/commit/57c0cd03965a8a7ad47dcf2d4d300d623e02e663))
+
 ## [133.0.0](https://github.com/grain-lang/libbinaryen/compare/v132.0.0...v133.0.0) (2026-10-07)
 
 
