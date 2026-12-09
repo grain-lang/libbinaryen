@@ -7,7 +7,7 @@ on:
 jobs:
   release-please:
     name: Create Release
-    runs-on: ubuntu-22.04
+    runs-on: blacksmith-4vcpu-ubuntu-2404
     permissions:
       contents: write
       pull-requests: write
@@ -27,7 +27,7 @@ jobs:
     needs: [release-please]
     if: ${{ needs.release-please.outputs.release_created }}
     name: Add archive to release
-    runs-on: macos-latest
+    runs-on: blacksmith-6vcpu-macos-26
     permissions:
       contents: write
     outputs:
@@ -39,7 +39,7 @@ jobs:
           brew install git-archive-all
 
       - name: Checkout code
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        uses: useblacksmith/checkout@75c49b6ed30ce59336e9252425796cfcfac155f8 # v1.8.3
         with:
           submodules: true
 
@@ -59,7 +59,7 @@ jobs:
   opam-release:
     needs: [release-please, add-archive]
     name: Publish to opam registry
-    runs-on: ubuntu-22.04
+    runs-on: blacksmith-4vcpu-ubuntu-2404
     permissions:
       contents: read
     steps:
@@ -92,7 +92,7 @@ jobs:
   npm-release:
     needs: [add-archive]
     name: Publish to npm registry
-    runs-on: ubuntu-22.04
+    runs-on: blacksmith-4vcpu-ubuntu-2404
     permissions:
       id-token: write
       contents: read
