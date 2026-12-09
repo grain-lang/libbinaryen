@@ -12,7 +12,7 @@ concurrency:
 jobs:
   build:
     name: "Build with emsdk"
-    runs-on: ubuntu-latest
+    runs-on: blacksmith-4vcpu-ubuntu-2604
     timeout-minutes: 60
 
     steps:
@@ -37,7 +37,7 @@ jobs:
           echo "$HOME/cmake/bin" >> $GITHUB_PATH
 
       - name: Checkout project
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        uses: useblacksmith/checkout@v1 # v7.0.1
         with:
           submodules: "recursive"
 
