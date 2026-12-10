@@ -1,5 +1,12 @@
 # Changelog
 
+## [134.1.0](https://github.com/grain-lang/libbinaryen/compare/v134.0.0...v134.1.0) (2026-12-10)
+
+
+### Features
+
+* Migrate workflows to Blacksmith runners ([#192](https://github.com/grain-lang/libbinaryen/issues/192)) ([008d4df](https://github.com/grain-lang/libbinaryen/commit/008d4dfc8752629fddec8bf6e0576207fc4afc98))
+
 ## [134.0.0](https://github.com/grain-lang/libbinaryen/compare/v133.0.0...v134.0.0) (2026-12-08)
 
 
